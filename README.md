@@ -8,18 +8,16 @@ This project was part of a Power BI course I completed on Udemy. Using a dataset
 
 The aim was to look at the company's sales performance from different angles, rather than just having all the figures in one report. I split the dashboard into four sections:
 
-Dashboard Overview
-
 1. Executive Dashboard
 
-A general overview of the company's performance, including:
+  A general overview of the company's performance, including:
 - Total revenue and profit
 - Total orders
 - Most ordered product categories
 
 2. Geographical Analysis
 
-A map showing sales across different territories. The size of each marker represents the sales generated in that area, making it easier to compare performance geographically.
+  A map showing sales across different territories. The size of each marker represents the sales generated in that area, making it easier to compare performance   geographically.
 
 3. Product Details
 
